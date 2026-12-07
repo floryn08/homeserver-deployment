@@ -1,4 +1,4 @@
-image: linuxserver/prowlarr:3.0.2
+image: linuxserver/prowlarr:3.1.0
 namespace: media-management
 
 host:
