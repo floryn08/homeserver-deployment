@@ -1,9 +1,9 @@
 dependencies:
 - name: argo-cd
   repository: https://argoproj.github.io/argo-helm
-  version: 10.20.0
+  version: 10.20.2
 - name: valkey
   repository: https://valkey-io.github.io/valkey-helm/
   version: 1.0.0
-digest: sha256:8bdf8b864cb32fbbc6054c3588462bd1fb44881c64b59392c4e3d4683a08a925
-generated: "2026-11-27T07:35:24.937369035Z"
+digest: sha256:c016e412324c73591b8f31bf693ac8ffb557271a44f11b665f92da38253cae76
+generated: "2026-12-01T00:33:30.500780681Z"
