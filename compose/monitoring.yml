@@ -1,6 +1,6 @@
 services:
   vmagent:
-    image: victoriametrics/vmagent:v1.157.0
+    image: victoriametrics/vmagent:v1.158.0
     container_name: vmagent
     restart: unless-stopped
     environment:
@@ -50,7 +50,7 @@ services:
       - monitoring
 
   scrutiny-collector:
-    image: ghcr.io/starosdev/scrutiny:1.80.2-collector
+    image: ghcr.io/starosdev/scrutiny:1.80.6-collector
     container_name: scrutiny-collector
     restart: unless-stopped
     environment:
