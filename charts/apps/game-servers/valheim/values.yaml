@@ -1,5 +1,5 @@
 namespace: game-servers
-image: mbround18/valheim:3.8.14
+image: mbround18/valheim:3.9.3
 ports:
 - name: 2456
   containerPort: 2456

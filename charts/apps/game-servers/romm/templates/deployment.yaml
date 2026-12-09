@@ -9,6 +9,9 @@ spec:
   selector:
     matchLabels:
       app.kubernetes.io/name: {{ .Release.Name }}
+  strategy:
+    # Keep the old RomM process off the database while the new version migrates it.
+    type: Recreate
   replicas: 1
   revisionHistoryLimit: 1
   template:
@@ -117,6 +120,26 @@ spec:
         - mountPath: /romm/config/config.yml
           name: streaming-config
           subPath: config.yml
+        # RomM 5.5.2 runs lengthy database migrations on first start.
+        # Allow up to 24 hours before Kubernetes may restart it for failed startup checks.
+        startupProbe:
+          exec:
+            command:
+            - curl
+            - -f
+            - http://localhost:8080
+          failureThreshold: 1440
+          periodSeconds: 60
+          timeoutSeconds: 5
+        readinessProbe:
+          exec:
+            command:
+            - curl
+            - -f
+            - http://localhost:8080
+          failureThreshold: 3
+          periodSeconds: 10
+          timeoutSeconds: 5
         livenessProbe:
           exec:
             command:
