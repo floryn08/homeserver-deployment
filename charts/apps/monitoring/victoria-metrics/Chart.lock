@@ -1,12 +1,12 @@
 dependencies:
 - name: victoria-metrics-single
   repository: https://victoriametrics.github.io/helm-charts
-  version: 0.52.0
+  version: 0.53.0
 - name: prometheus-node-exporter
   repository: https://prometheus-community.github.io/helm-charts
   version: 6.0.0
 - name: kube-state-metrics
   repository: https://prometheus-community.github.io/helm-charts
   version: 9.1.1
-digest: sha256:7b190edd3e67994a75fc9b1699e022d4bc2c6cf665b026538d39572ed85cf175
-generated: "2026-12-07T09:35:56.670144032Z"
+digest: sha256:2327d03f6d148340a72f92fcdca4b680d8a820a0327462dc14c47782898c40a6
+generated: "2026-12-09T11:22:50.424461314Z"
