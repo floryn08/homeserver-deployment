@@ -89,8 +89,6 @@ traefik:
     letsencrypt:
       acme:
         storage: /letsencrypt/acme.json
-        httpChallenge:
-          entryPoint: "web"
         dnsChallenge:
           provider: cloudflare
   env:
