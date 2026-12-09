@@ -35,8 +35,10 @@ spec:
         image: {{ .Values.image }}
         imagePullPolicy: IfNotPresent
         resources:
+          requests:
+            cpu: "{{ .Values.resources.requests.cpu }}"
           limits:
-            cpu: {{ .Values.resources.limits.cpu }}
+            cpu: "{{ .Values.resources.limits.cpu }}"
         securityContext:
           privileged: true
         envFrom:
