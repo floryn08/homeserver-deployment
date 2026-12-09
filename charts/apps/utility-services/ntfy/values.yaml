@@ -1,4 +1,4 @@
-image: binwiederhier/ntfy:v2.38.3
+image: binwiederhier/ntfy:v2.38.4
 namespace: utility-services
 timezone: Europe/Bucharest
 
