@@ -126,6 +126,11 @@ spec:
             secretKeyRef:
               name: {{ .Release.Name }}-secrets
               key: HOMEPAGE_VAR_PAPERLESS_NGX_API_KEY
+        - name: HOMEPAGE_VAR_ROMM_API_KEY
+          valueFrom:
+            secretKeyRef:
+              name: {{ .Release.Name }}-secrets
+              key: HOMEPAGE_VAR_ROMM_API_KEY
         - name: HOMEPAGE_VAR_PORTAINER_API_KEY
           valueFrom:
             secretKeyRef:

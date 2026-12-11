@@ -409,6 +409,7 @@ data:
           widget:
             type: romm
             url: http://romm.game-servers.svc:8080
+            key: {{ "{{HOMEPAGE_VAR_ROMM_API_KEY}}" }}
             fields: ["platforms", "totalRoms", "saves", "states"]
 
       - Dolphin:
