@@ -1,4 +1,4 @@
-image: ollama/ollama:0.40.21
+image: ollama/ollama:0.40.22
 namespace: ai-services
 
 storage:
