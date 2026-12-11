@@ -110,7 +110,7 @@ crowdsec:
         sslmode: disable
 
 webUi:
-  image: ghcr.io/theduffman85/crowdsec-web-ui:2026.12.3
+  image: ghcr.io/theduffman85/crowdsec-web-ui:2026.12.4
   namespace: core-services
   timezone: Europe/Bucharest
   host:

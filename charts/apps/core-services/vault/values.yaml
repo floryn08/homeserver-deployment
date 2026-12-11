@@ -3,7 +3,7 @@ vaultDataPath: /srv/appdata/core-services/vault/data
 backup:
   enabled: true
   resticImage: restic/restic:0.20.0
-  rcloneImage: rclone/rclone:1.76.0
+  rcloneImage: rclone/rclone:1.76.1
 
 vault:
   global:
