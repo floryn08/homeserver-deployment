@@ -5,7 +5,7 @@ backup:
   enabled: true
   postgresImage: postgres:18.7-alpine
   resticImage: restic/restic:0.20.0
-  rcloneImage: rclone/rclone:1.76.0
+  rcloneImage: rclone/rclone:1.76.1
 
 postgresql:
   image:
