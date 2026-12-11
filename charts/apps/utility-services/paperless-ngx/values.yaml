@@ -1,10 +1,10 @@
-image: ghcr.io/paperless-ngx/paperless-ngx:3.5.1
+image: ghcr.io/paperless-ngx/paperless-ngx:3.6.0
 namespace: &namespace utility-services
 
 backup:
   enabled: true
   resticImage: restic/restic:0.20.0
-  rcloneImage: rclone/rclone:1.76.0
+  rcloneImage: rclone/rclone:1.76.1
 
 valkey:
   persistence:
