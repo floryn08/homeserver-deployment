@@ -4,7 +4,7 @@ namespace: utility-services
 backup:
   enabled: true
   resticImage: restic/restic:0.20.0
-  rcloneImage: rclone/rclone:1.76.0
+  rcloneImage: rclone/rclone:1.76.1
 
 host:
   subdomain: vault
