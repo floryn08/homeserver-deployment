@@ -6,6 +6,8 @@ env:
   PGID: "1000"
   TZ: Europe/Bucharest
   DEFAULT_WORKSPACE: /config/workspace
+  EXTENSIONS_GALLERY: |
+    {"serviceUrl":"https://marketplace.visualstudio.com/_apis/public/gallery","itemUrl":"https://marketplace.visualstudio.com/items"}
 
 host:
   subdomain: code
