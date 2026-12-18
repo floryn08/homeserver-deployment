@@ -8,6 +8,9 @@ spec:
   serviceName: {{ .Release.Name }}-service
   servicePort: pgadmin4-port
   subdomain: {{ .Values.host.subdomain }}
+  middlewares:
+    - name: home-lan-only
+      namespace: core-services
   entrypoints:
     - websecure
   tls:

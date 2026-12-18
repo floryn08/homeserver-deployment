@@ -8,6 +8,9 @@ spec:
   serviceName: {{ .Release.Name }}
   servicePort: http
   subdomain: {{ .Values.host.subdomain }}
+  middlewares:
+    - name: home-lan-only
+      namespace: core-services
   entrypoints:
     - websecure
   tls:

@@ -9,6 +9,9 @@ spec:
   serviceName: {{ .Release.Name }}-web-ui
   servicePort: http
   subdomain: {{ .Values.webUi.host.subdomain }}
+  middlewares:
+    - name: home-lan-only
+      namespace: core-services
   entrypoints:
   - websecure
   tls:

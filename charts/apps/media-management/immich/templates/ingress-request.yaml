@@ -35,3 +35,5 @@ spec:
   middlewares:
   - name: {{ .Release.Name }}-buffering
     namespace: {{ .Values.namespace }}
+  - name: home-lan-only
+    namespace: core-services

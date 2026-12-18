@@ -72,6 +72,9 @@ spec:
   serviceName: whoami
   servicePort: http
   subdomain: {{ .Values.whoami.host.subdomain }}
+  middlewares:
+    - name: home-lan-only
+      namespace: core-services
   entrypoints:
     - websecure
   tls:

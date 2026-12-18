@@ -1,0 +1,10 @@
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: home-lan-only
+  namespace: {{ .Values.namespace }}
+spec:
+  ipAllowList:
+    sourceRange:
+      - 192.168.0.0/24
+      - 10.8.0.0/24
