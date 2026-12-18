@@ -43,11 +43,12 @@ spec:
           protocol: {{ $val.protocol }}
         {{- end }}
         livenessProbe:
-          exec:
-            command:
-            - curl 
-            - -fSs 
-            - http://localhost:3000
+          httpGet:
+            path: /
+            port: http
+            httpHeaders:
+            - name: Host
+              value: "{{ .Values.host.subdomain }}.{{ .Values.host.domain }}"
           failureThreshold: 5
           periodSeconds: 10
           timeoutSeconds: 5

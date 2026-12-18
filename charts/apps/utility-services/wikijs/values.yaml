@@ -3,6 +3,7 @@ namespace: utility-services
 
 host:
   subdomain: wiki
+  domain: home
 
 secrets:
   domain:
