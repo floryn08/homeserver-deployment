@@ -18,6 +18,7 @@ spec:
       annotations:
         checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
     spec:
+      serviceAccountName: default
       automountServiceAccountToken: false
       volumes:
       - name: {{ .Release.Name }}
