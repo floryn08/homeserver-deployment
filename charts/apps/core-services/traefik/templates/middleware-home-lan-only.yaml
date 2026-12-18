@@ -8,3 +8,5 @@ spec:
     sourceRange:
       - 192.168.0.0/24
       - 10.8.0.0/24
+      # k3s pod/CNI network: node-local requests are SNATed to 10.42.0.1
+      - 10.42.0.0/24
