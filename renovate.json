@@ -138,6 +138,21 @@
       ]
     },
     {
+      "description": "Keep Omada controller updates in a separate PR to control when the mini PC stack restarts it",
+      "matchFileNames": [
+        "compose/**"
+      ],
+      "matchPackageNames": [
+        "mbentley/omada-controller"
+      ],
+      "groupName": "Omada controller",
+      "groupSlug": "omada-controller",
+      "addLabels": [
+        "area:compose",
+        "area:omada"
+      ]
+    },
+    {
       "matchUpdateTypes": [
         "patch",
         "digest"
