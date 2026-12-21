@@ -41,6 +41,9 @@ immich:
 
   server:
     persistence:
+      cache:
+        enabled: true
+        type: emptyDir
       external:
         enabled: true
         type: hostPath
@@ -52,10 +55,10 @@ immich:
           main:
             image:
               repository: ghcr.io/immich-app/immich-server
-              tag: v3.4.3
+              tag: v4.0.0
             env:
               REDIS_HOSTNAME: '{{ printf "%s-valkey" .Release.Name }}'
-              IMMICH_MACHINE_LEARNING_URL: '{{ printf "http://%s-machine-learning:3003" .Release.Name }}'
+              IMMICH_CONFIG_MACHINE_LEARNING_URLS: '{{ printf "http://%s-machine-learning:3003" .Release.Name }}'
               DB_HOSTNAME: "{{ .Release.Name }}-postgresql"
               DB_USERNAME: immich
               DB_DATABASE_NAME: immich
@@ -78,7 +81,7 @@ immich:
           main:
             image:  
               repository: ghcr.io/immich-app/immich-machine-learning
-              tag: v3.4.3
+              tag: v4.0.0
 
 postgresql:
   image:
