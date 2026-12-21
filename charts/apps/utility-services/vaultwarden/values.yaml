@@ -13,6 +13,9 @@ secrets:
   domain:
     key: primaryDomain
     path: kv/data/domains
+  homeDomain:
+    key: homeDomain
+    path: kv/data/domains
 
 storage:
   appdataBasePath: /srv/appdata

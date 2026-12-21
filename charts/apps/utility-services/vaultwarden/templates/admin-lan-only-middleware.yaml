@@ -1,0 +1,12 @@
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: {{ .Release.Name }}-admin-lan-only
+  namespace: {{ .Values.namespace }}
+spec:
+  ipAllowList:
+    sourceRange:
+      - 192.168.0.0/24
+      - 10.8.0.0/24
+      # node-local LAN requests are SNATed to the CNI gateway by k3s service LB
+      - 10.42.0.1/32

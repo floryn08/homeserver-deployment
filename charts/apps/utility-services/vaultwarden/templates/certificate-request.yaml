@@ -1,0 +1,10 @@
+apiVersion: networking.alm.homelab/v1
+kind: CertificateRequest
+metadata:
+  name: {{ .Release.Name }}-local-certificaterequest
+  namespace: {{ .Values.namespace }}
+spec:
+  domainKey: {{ .Values.secrets.homeDomain.key }}
+  secretName: {{ .Release.Name }}-local-certificate-secret
+  subdomain: {{ .Values.host.subdomain }}
+  vaultPath: {{ .Values.secrets.homeDomain.path }}
