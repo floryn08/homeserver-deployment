@@ -1,6 +1,6 @@
 dependencies:
 - name: immich
-  repository: https://immich-app.github.io/immich-charts
-  version: 0.12.0
-digest: sha256:4b7f65653f290c40608c56d8c60e230f4cd8a91842a2c1d5dd77d46346447f55
-generated: "2026-07-06T11:23:03.153973158+03:00"
+  repository: oci://ghcr.io/immich-app/immich-charts
+  version: 0.14.0
+digest: sha256:7663f9a12a49aa9e86b0e0c0e9e5f0edb2db199530da1d2bbf4a37011d4591be
+generated: "2026-12-21T10:11:45.360060017+02:00"
