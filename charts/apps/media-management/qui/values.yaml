@@ -1,4 +1,4 @@
-image: ghcr.io/autobrr/qui:v1.39.0
+image: ghcr.io/autobrr/qui:v1.40.0
 namespace: media-management
 
 resources:
