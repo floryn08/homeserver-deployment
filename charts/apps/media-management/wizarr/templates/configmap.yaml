@@ -7,3 +7,10 @@ data:
   PUID: '1000'
   PGID: '1000'
   TZ: Europe/Bucharest
+  # Wizarr is only reachable through the Traefik ingress, so trust its proxy headers
+  TRUST_PROXY_HEADERS: 'true'
+  PROXY_FIX_X_FOR: '1'
+  PROXY_FIX_X_PROTO: '1'
+  PROXY_FIX_X_HOST: '1'
+  PROXY_FIX_X_PORT: '1'
+  PROXY_FIX_X_PREFIX: '1'
