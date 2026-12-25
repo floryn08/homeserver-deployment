@@ -67,7 +67,7 @@ services:
       - homeserver
 
   omada:
-    image: mbentley/omada-controller:6.4.0.53@sha256:05f2421288c2733834cdaefb31751624bf4c2d1b50f379c21159a84c4bd7f236
+    image: mbentley/omada-controller:6.4.0.53@sha256:94fbc92d763a997f5012e9779fd588368143d78feb558361ce4adc323aad3db1
     container_name: omada
     restart: unless-stopped
     network_mode: host
