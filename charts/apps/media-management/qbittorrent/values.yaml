@@ -1,4 +1,4 @@
-image: lscr.io/linuxserver/qbittorrent:5.3.1
+image: lscr.io/linuxserver/qbittorrent:5.3.2
 namespace: media-management
 
 resources:
