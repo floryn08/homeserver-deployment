@@ -8,3 +8,5 @@ data:
   COLLECTOR_CRON_SCHEDULE: '0 0 * * *'
   # Scrutiny is only reachable through the Traefik ingress; trust its X-Forwarded-For (pod CIDR)
   SCRUTINY_WEB_LISTEN_TRUSTED_PROXIES: '10.42.0.0/24'
+  # Pin the embedded collector's host id; without it v2 derives one from the pod name
+  COLLECTOR_HOST_ID: 'server'
