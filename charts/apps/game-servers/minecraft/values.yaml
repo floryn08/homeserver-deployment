@@ -1,4 +1,4 @@
-image: itzg/minecraft-server:2026.12.1
+image: itzg/minecraft-server:2026.12.2
 namespace: game-servers
 
 backup:
