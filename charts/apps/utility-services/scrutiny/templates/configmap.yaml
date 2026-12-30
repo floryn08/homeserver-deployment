@@ -6,3 +6,5 @@ metadata:
 data:
   TZ: 'Europe/Bucharest'
   COLLECTOR_CRON_SCHEDULE: '0 0 * * *'
+  # Scrutiny is only reachable through the Traefik ingress; trust its X-Forwarded-For (pod CIDR)
+  SCRUTINY_WEB_LISTEN_TRUSTED_PROXIES: '10.42.0.0/24'
