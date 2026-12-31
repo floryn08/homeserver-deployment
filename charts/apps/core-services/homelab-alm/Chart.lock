@@ -1,6 +1,6 @@
 dependencies:
 - name: homelab-alm
   repository: https://floryn08.github.io/homelab-alm
-  version: 1.5.37
-digest: sha256:d479288a0ee012597e6ef17ff2bdf4157304f12ee4e239fa0f2a88810517e888
-generated: "2026-12-29T07:31:49.762947389Z"
+  version: 1.5.39
+digest: sha256:b75214fa309bea17692ba18347a61e0c75cfd3db5c991287abb54d4863e6bd3e
+generated: "2026-12-31T00:33:21.242174324Z"
