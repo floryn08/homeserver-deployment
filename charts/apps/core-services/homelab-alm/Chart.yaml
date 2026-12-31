@@ -6,5 +6,5 @@ version: 0.1.0
 
 dependencies:
 - name: homelab-alm
-  version: 1.5.37
+  version: 1.5.39
   repository: https://floryn08.github.io/homelab-alm
